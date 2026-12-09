@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday, Laya",
+  "description": "A romantic interactive birthday surprise web app crafted for Laya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
